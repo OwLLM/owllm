@@ -368,6 +368,8 @@ That's why the data/ tree is open and community-driven even though the app binar
 
 ## ✨ Recent highlights
 
+- **1.1.3 — lighter and self-repairing:** a reopened project loads only the browser tab in front, hidden tabs sleep, and WSL gives its memory back when an agent's command ends. After a crash the app restarts a stuck graphics process, keeps the companion see-through and stops leftover agents. Old machines on the Devices page can be hidden or deleted.
+- **1.0.87 — Devices and Models:** streamlined device details, a persistent agent panel and resizable screenshot/live-view windows; redesigned model cards, DNA usage guidance, Hugging Face metadata and an independently scrolling details column with Activity & updates first.
 - **Companion conversation and control:** selectable characters, voice, dictation, attachments, project actions on supported paths, and six messaging bridges.
 - **Memory + native code map:** retrieve durable project knowledge and inspect code structure from the agent workspace.
 - **PDFs agents can inspect:** original files, rendered page images, and Korean/English OCR when extracted text is unusable, with bounded page processing.
@@ -550,10 +552,12 @@ After a deep, citation-backed review of how agentic systems actually succeed and
 - **No more doubled output** — fixed a race that could run a team's orchestrator twice at once, interleaving two streams into one garbled reply.
 
 <details>
-<summary><b>Full changelog (0.6.37 → 1.0.62)</b></summary>
+<summary><b>Full changelog (0.6.37 → 1.1.3)</b></summary>
 
 | Version | Highlight |
 |---|---|
+| **1.1.3** | Lower memory use: saved tabs load when first used, hidden tabs sleep, WSL file cache is released. Crash repairs: stuck graphics process, black companion background, leftover agents. One message starts one agent. Saying "deploy it" no longer starts an app release. Devices: Hide and Delete. Project handoffs wait for the target's model choices. |
+| **1.0.87** | Devices: fewer duplicate controls, persistent agent panel, Screen and input page with resizable viewers. Models: usage filters, per-tab sorting, Hugging Face provenance/files/evaluations, update status and independent details scrolling. PDF attachment timeouts and app password-autofill safeguards. |
 | **1.0.62** | **Solo agents as fast as the Code page** — reused workspace per page, capped resumed session, quick runs skip the full verify · **CLIs update themselves when new models arrive** + ⬆ Update all CLIs · **Claude Opus 5.5, GPT-6 Sol/Luna, Grok 4.7** · Notebook judge reads narrated verdicts · two Agents pages on one project run independently |
 | **1.0.61** | Agentic teams finish the job — completion loop, coverage-based done, team publish, Project-Card mode · Stop targets the run · idle app no longer boots WSL every heartbeat |
 | **1.0.43** | **Digital Twin project assets (`.owdt`) + hierarchical assembly import/link** · merged parts select as one atomic unit · canvas ↔ parts-list selection sync · actuator overview infographic · natural TTS voices + a global Stop · dictation inserts at the caret · macOS WebKit history bounded |

@@ -16,6 +16,7 @@
     { "id": "claude-haiku-4-5-20251001", "display": "Claude Haiku 4.5" }
   ],
   "openai": [
+    { "id": "gpt-6.3-astra", "display": "GPT-6.3 Astra", "sub": true, "api": true, "effort": ["low", "medium", "high", "extra_high", "max"] },
     { "id": "gpt-6.2-astra", "display": "GPT-6.2 Astra", "sub": true, "api": true, "effort": ["low", "medium", "high", "extra_high", "max"] },
     { "id": "gpt-6.2-sol", "display": "GPT-6.2 Sol", "sub": true, "api": true, "effort": ["low", "medium", "high", "extra_high", "max"] },
     { "id": "gpt-6-astra",   "display": "GPT-6 Astra",   "sub": true, "api": true, "effort": ["low", "medium", "high", "extra_high", "max"] },
@@ -32,7 +33,6 @@
   "xai": [
     { "id": "grok-4.7",       "display": "Grok 4.7",       "sub": true, "api": true },
     { "id": "grok-4.6",       "display": "Grok 4.6",       "sub": true, "api": true },
-    { "id": "grok-build-0.1", "display": "Grok Build 0.1", "sub": true, "api": true },
     { "id": "grok-4.5",  "display": "Grok 4.5",  "sub": true, "api": true },
     { "id": "grok-4.3",  "display": "Grok 4.3",  "sub": true, "api": true },
     { "id": "grok-4.20", "display": "Grok 4.20", "sub": true, "api": true }
@@ -44,23 +44,18 @@
     {"id": "kimi-for-coding-highspeed", "display": "Kimi Code K2.7 HighSpeed", "sub": true},
     { "id": "kimi-k3.1-pro", "display": "Kimi K3.1 Pro", "sub": true, "api": true },
     { "id": "kimi-k3.1-pro-highspeed", "display": "Kimi K3.1 Pro HighSpeed", "sub": true, "api": true },
-    { "id": "kimi-k3", "display": "Kimi K3", "sub": true, "api": true },
-    { "id": "kimi-k2.7", "display": "Kimi K2.7", "sub": true, "api": true }
+    { "id": "kimi-k3", "display": "Kimi K3", "sub": true, "api": true }
   ],
   "deepseek": [
     {"id": "deepseek-flash", "display": "DeepSeek V4.1 Flash", "api": true},
-    { "id": "deepseek-v4-pro",              "display": "DeepSeek V4 Pro",              "api": true },
-    { "id": "deepseek-v4-flash",            "display": "DeepSeek V4 Flash",            "api": true },
-    { "id": "deepseek-v4-flash-vision-exp", "display": "DeepSeek V4 Flash Vision Exp", "api": true }
+    { "id": "deepseek-v4-pro",              "display": "DeepSeek V4 Pro",              "api": true }
   ],
   "groq": [
+    { "id": "meta-models/muse-spark-open", "display": "Muse Spark Open (Enterprise preview)", "api": true },
     {"id": "minimaxai/minimax-m2.7", "display": "MiniMax M2.7 (Enterprise preview)", "api": true},
-    { "id": "groq/compound",             "display": "Groq Compound",  "api": true },
-    { "id": "groq/compound-mini",        "display": "Groq Compound Mini", "api": true },
     { "id": "openai/gpt-oss-120b",       "display": "GPT-OSS 120B",   "api": true },
     { "id": "openai/gpt-oss-20b",        "display": "GPT-OSS 20B",    "api": true },
     { "id": "qwen/qwen3.8-27b",          "display": "Qwen 3.8 27B",   "api": true },
-    { "id": "qwen/qwen3.6-27b",          "display": "Qwen 3.6 27B",   "api": true },
     { "id": "llama-3.3-70b-versatile",   "display": "Llama 3.3 70B",  "api": true }
   ],
   "perplexity": [
@@ -70,16 +65,18 @@
     { "id": "sonar-deep-research", "display": "Sonar Deep Research", "api": true }
   ],
   "mistral": [
+    { "id": "mistral-large-4-0", "display": "Mistral Large 4", "api": true },
+    { "id": "zai-glm-5-4", "display": "GLM 5.4 (Mistral)", "api": true },
     {"id": "zai-glm-5-3", "display": "GLM 5.3 (Mistral)", "api": true},
     {"id": "mistral-medium-3-5", "display": "Mistral Medium 3.5", "api": true},
     { "id": "mistral-large-latest",    "display": "Mistral Large",    "api": true },
     { "id": "mistral-medium-latest",   "display": "Mistral Medium",   "api": true },
-    { "id": "magistral-medium-latest", "display": "Magistral Medium", "api": true },
-    { "id": "devstral-small-latest",   "display": "Devstral Small",   "api": true },
-    { "id": "codestral-latest",        "display": "Codestral",        "api": true },
     { "id": "mistral-small-latest",    "display": "Mistral Small",    "api": true }
   ],
   "together": [
+    { "id": "moonshotai/Kimi-K3.1-Pro", "display": "Kimi K3.1 Pro", "api": true },
+    { "id": "Qwen/Qwen4-Max", "display": "Qwen 4 Max", "api": true },
+    { "id": "meta-models/Muse-Spark-Open-816B-A42B", "display": "Muse Spark Open 816B A42B", "api": true },
     {"id": "MiniMaxAI/MiniMax-M3.1-Flash", "display": "MiniMax M3.1 Flash", "api": true},
     {"id": "MiniMaxAI/MiniMax-M3", "display": "MiniMax M3", "api": true},
     {"id": "thinkingmachines/Inkling", "display": "Inkling", "api": true},
@@ -100,17 +97,15 @@
     { "id": "meta-llama/Llama-3.3-70B-Instruct-Turbo", "display": "Llama 3.3 70B Turbo", "api": true }
   ],
   "gemini": [
-    { "id": "gemini-4-argon",         "display": "Gemini 4 Argon",         "sub": true, "api": true },
+    { "id": "gemini-4-carbon",        "display": "Gemini 4 Carbon",        "sub": true, "api": true },
+    { "id": "gemini-4-neon",          "display": "Gemini 4 Neon",          "api": true },
+    { "id": "gemini-4-hydrogen",      "display": "Gemini 4 Hydrogen",      "sub": true, "api": true },
     { "id": "gemini-3.8-flash",       "display": "Gemini 3.8 Flash",       "sub": true, "api": true },
-    { "id": "gemini-3.7-flash",       "display": "Gemini 3.7 Flash",       "sub": true, "api": true },
     { "id": "gemini-3.6-flash",       "display": "Gemini 3.6 Flash",       "sub": true, "api": true },
-    { "id": "gemini-3.5-flash",       "display": "Gemini 3.5 Flash",       "sub": true, "api": true },
     { "id": "gemini-3.5-flash-lite",  "display": "Gemini 3.5 Flash-Lite",  "sub": true, "api": true },
     { "id": "gemini-3.1-flash-lite",  "display": "Gemini 3.1 Flash-Lite",  "sub": true, "api": true },
     { "id": "gemini-3.1-pro-preview", "display": "Gemini 3.1 Pro Preview", "sub": true, "api": true },
     { "id": "gemini-3-flash-preview", "display": "Gemini 3 Flash Preview", "sub": true, "api": true },
-    { "id": "gemini-2.5-pro",         "display": "Gemini 2.5 Pro",         "sub": true, "api": true },
-    { "id": "gemini-2.5-flash",       "display": "Gemini 2.5 Flash",       "sub": true, "api": true },
     { "id": "gemini-2.5-flash-lite",  "display": "Gemini 2.5 Flash-Lite",  "api": true }
   ]
 }

@@ -368,6 +368,7 @@ That's why the data/ tree is open and community-driven even though the app binar
 
 ## ✨ Recent highlights
 
+- **1.1.6 — GUI Builder on real projects, Qwen4 that fits:** the builder previews a project's real React screens (missing preview tools installed with one click, Vite settings handled), and the item you pick is shared with the project's agent so you can just say "make this wider". Qwen4 mixture-of-experts models keep their experts in system RAM and their lookup tables on disk, so bigger models run on smaller GPUs. Engines no longer ask to update after a brief GPU detection hiccup.
 - **1.1.5 — GUI Builder grows up:** the builder opens in its own window from a new header button, opens straight into the project you are working on, and keeps a personal **component library** you can reuse across projects. A new **Design Mode** lets you pick any control or container on screen and restyle it visually. Newest models (GPT-6.3 Astra, Gemini 4 Carbon/Neon/Hydrogen, Mistral Large 4), correct plan-usage bars, page translation and script pop-ups in the in-app browser, and smarter local-model downloads.
 - **1.1.3 — lighter and self-repairing:** a reopened project loads only the browser tab in front, hidden tabs sleep, and WSL gives its memory back when an agent's command ends. After a crash the app restarts a stuck graphics process, keeps the companion see-through and stops leftover agents. Old machines on the Devices page can be hidden or deleted.
 - **1.0.87 — Devices and Models:** streamlined device details, a persistent agent panel and resizable screenshot/live-view windows; redesigned model cards, DNA usage guidance, Hugging Face metadata and an independently scrolling details column with Activity & updates first.
@@ -553,10 +554,11 @@ After a deep, citation-backed review of how agentic systems actually succeed and
 - **No more doubled output** — fixed a race that could run a team's orchestrator twice at once, interleaving two streams into one garbled reply.
 
 <details>
-<summary><b>Full changelog (0.6.37 → 1.1.5)</b></summary>
+<summary><b>Full changelog (0.6.37 → 1.1.6)</b></summary>
 
 | Version | Highlight |
 |---|---|
+| **1.1.6** | GUI Builder previews real project screens: one-click preview tools, Vite settings, test files hidden · **picked item is shared with the project agent** · Qwen4 MoE experts in RAM, PLE lookup tables recognised and sized correctly · no false engine update after a GPU probe hiccup · handoffs wait for a model and keep a history · Usage panel follows the selected provider |
 | **1.1.5** | **GUI Builder in its own window** + header button, opens in the current project · **My library** of reusable components · **Design Mode**: select and restyle any control · agent skill for GUI components with the whole design in view · **GPT-6.3 Astra, Gemini 4 Carbon/Neon/Hydrogen, Mistral Large 4** and more; retired models removed · Usage panel: shared quota reads, no false 100%, follows the selected provider · in-app browser: page translation, script-filled pop-ups, site search tool for agents · Hugging Face search filters combine (AND), shared n-gram tables download correctly · K-Dense, Hugging Face and Vercel skill sources, extra skills download on demand · handoffs wait for a model and keep a history |
 | **1.1.3** | Lower memory use: saved tabs load when first used, hidden tabs sleep, WSL file cache is released. Crash repairs: stuck graphics process, black companion background, leftover agents. One message starts one agent. Saying "deploy it" no longer starts an app release. Devices: Hide and Delete. Project handoffs wait for the target's model choices. |
 | **1.0.87** | Devices: fewer duplicate controls, persistent agent panel, Screen and input page with resizable viewers. Models: usage filters, per-tab sorting, Hugging Face provenance/files/evaluations, update status and independent details scrolling. PDF attachment timeouts and app password-autofill safeguards. |

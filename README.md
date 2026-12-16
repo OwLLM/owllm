@@ -228,14 +228,16 @@ Give **Studio** the product launch and **Field notes** the site visit report. Ea
 
 ## ✨ Recent highlights
 
+- **1.1.7 — GUI Master and Flight Path.** Select a control and ask GUI Master to change it. Watch the preview refresh, sketch artwork in AI Drawing and bring a saved component into your project. In Agents, replay a run and inspect each recorded handoff on the editable graph.
 - **1.1.6 — GUI Builder on real projects, Qwen4 that fits:** the builder previews a project's real React screens (missing preview tools installed with one click, Vite settings handled), and the item you pick is shared with the project's agent so you can just say "make this wider". Qwen4 mixture-of-experts models keep their experts in system RAM and their lookup tables on disk, so bigger models run on smaller GPUs. Engines no longer ask to update after a brief GPU detection hiccup.
 - **1.1.5 — GUI Builder grows up:** the builder opens in its own window from a new header button, opens straight into the project you are working on, and keeps a personal **component library** you can reuse across projects. A new **Design Mode** lets you pick any control or container on screen and restyle it visually. Newest models (GPT-6.3 Astra, Gemini 4 Carbon/Neon/Hydrogen, Mistral Large 4), correct plan-usage bars, page translation and script pop-ups in the in-app browser, and smarter local-model downloads.
 
 <details>
-<summary><b>Full changelog (0.6.37 → 1.1.6)</b></summary>
+<summary><b>Full changelog (0.6.37 → 1.1.7)</b></summary>
 
 | Version | Highlight |
 |---|---|
+| **1.1.7** | GUI Master remembers each project and works across Live GUI, Components, AI Drawing and My Library · Flight Path combines replay and editing for Solo and Team · file attachments in Companion and GUI Master · improved previews for large documents |
 | **1.1.6** | GUI Builder previews real project screens: one-click preview tools, Vite settings, test files hidden · **picked item is shared with the project agent** · Qwen4 MoE experts in RAM, PLE lookup tables recognised and sized correctly · no false engine update after a GPU probe hiccup · handoffs wait for a model and keep a history · Usage panel follows the selected provider |
 | **1.1.5** | **GUI Builder in its own window** + header button, opens in the current project · **My library** of reusable components · **Design Mode**: select and restyle any control · agent skill for GUI components with the whole design in view · **GPT-6.3 Astra, Gemini 4 Carbon/Neon/Hydrogen, Mistral Large 4** and more; retired models removed · Usage panel: shared quota reads, no false 100%, follows the selected provider · in-app browser: page translation, script-filled pop-ups, site search tool for agents · Hugging Face search filters combine (AND), shared n-gram tables download correctly · K-Dense, Hugging Face and Vercel skill sources, extra skills download on demand · handoffs wait for a model and keep a history |
 | **1.1.3** | Lower memory use: saved tabs load when first used, hidden tabs sleep, WSL file cache is released. Crash repairs: stuck graphics process, black companion background, leftover agents. One message starts one agent. Saying "deploy it" no longer starts an app release. Devices: Hide and Delete. Project handoffs wait for the target's model choices. |

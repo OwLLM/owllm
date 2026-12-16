@@ -1,0 +1,25 @@
+{
+  "name": "OwLLM tool discovery and read-only scripting trial",
+  "date": "2026-12-16",
+  "status": "Development build, both options off by default",
+  "model": "Gemma 4 E4B Q5_K_M",
+  "server": "llama-server b13265",
+  "temperature": 0,
+  "source": "OwLLM internal trial, run-tool-discovery-trial.mjs",
+  "limitations": "One model. Server-reported prompt tokens exclude generated tokens. No timing, price or general performance claim.",
+  "discovery": {
+    "task": "Select the requested MCP server and tool with required arguments. Real tool definitions, simulated replies.",
+    "servers": 6,
+    "connectedTools": 36,
+    "tasks": 8,
+    "attemptsPerMode": 16,
+    "fullList": { "meanFirstPromptTokens": 15882, "validCalls": 14, "meanRounds": 1.1 },
+    "onDemand": { "meanFirstPromptTokens": 9520, "validCalls": 16, "meanRounds": 2.4 }
+  },
+  "fileScan": {
+    "task": "Identify the file with the most lines among 12 synthetic Markdown files. Connected MCP servers disabled.",
+    "direct": { "meanTotalPromptTokens": 181900, "meanRounds": 13 },
+    "scriptWithPromptHint": { "meanTotalPromptTokens": 20082, "meanRounds": 2 },
+    "control": "When offered run_code without the prompt hint, the model did not write a script."
+  }
+}

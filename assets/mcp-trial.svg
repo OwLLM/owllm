@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="350" viewBox="0 0 1080 350" role="img" aria-labelledby="title">
+  <title id="title">OwLLM development trial with Gemma 4 E4B. Two independent prompt token comparisons.</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#162e49"/><stop offset=".52" stop-color="#0d1729"/><stop offset="1" stop-color="#282046"/></linearGradient>
+  </defs>
+  <rect width="1080" height="350" rx="24" fill="url(#bg)"/>
+  <path d="M540 32V285M42 301H1038" stroke="#425373"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#f1f8ff">
+    <g transform="translate(42 50)">
+      <text font-size="28" font-weight="700">12-file scan</text>
+      <text font-size="21" x="456" text-anchor="end" fill="#cbd6ea">Whole task</text>
+      <text font-size="54" font-weight="700" y="66" fill="#6cf1fd">89.0%</text>
+      <text font-size="24" x="177" y="65" fill="#6cf1fd">fewer prompt tokens</text>
+      <g transform="translate(0 117)" font-size="23">
+        <text>Direct</text><text x="456" text-anchor="end" font-weight="700">181,900</text>
+        <rect y="13" width="456" height="14" rx="7" fill="#ffffff" opacity=".1"/>
+        <rect y="13" width="456.0" height="14" rx="7" fill="#909fba"/>
+      </g>
+      <g transform="translate(0 183)" font-size="23">
+        <text>Script + hint</text><text x="456" text-anchor="end" font-weight="700">20,082</text>
+        <rect y="13" width="456" height="14" rx="7" fill="#ffffff" opacity=".1"/>
+        <rect y="13" width="50.3" height="14" rx="7" fill="#6cf1fd"/>
+      </g>
+    </g>
+    <g transform="translate(582 50)">
+      <text font-size="28" font-weight="700">MCP discovery</text>
+      <text font-size="21" x="456" text-anchor="end" fill="#cbd6ea">First request</text>
+      <text font-size="54" font-weight="700" y="66" fill="#c5afff">40.1%</text>
+      <text font-size="24" x="177" y="65" fill="#c5afff">fewer prompt tokens</text>
+      <g transform="translate(0 117)" font-size="23">
+        <text>Full list</text><text x="456" text-anchor="end" font-weight="700">15,882</text>
+        <rect y="13" width="456" height="14" rx="7" fill="#ffffff" opacity=".1"/>
+        <rect y="13" width="456.0" height="14" rx="7" fill="#909fba"/>
+      </g>
+      <g transform="translate(0 183)" font-size="23">
+        <text>On demand</text><text x="456" text-anchor="end" font-weight="700">9,520</text>
+        <rect y="13" width="456" height="14" rx="7" fill="#ffffff" opacity=".1"/>
+        <rect y="13" width="273.3" height="14" rx="7" fill="#c5afff"/>
+      </g>
+    </g>
+    <text x="540" y="332" font-size="20" text-anchor="middle" fill="#cbd6ea">OwLLM   /   Development trial   ·   Gemma 4 E4B   ·   16 December 2026</text>
+  </g>
+</svg>

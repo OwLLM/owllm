@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 282" width="1080" height="282" role="img" aria-labelledby="title desc">
+  <title id="title">One OwLLM project across two computers</title>
+  <desc id="desc">A GPU workstation serves a local model. OwLLM connects it to agents on a laptop where you can review the changes and run tests.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".2">
+      <stop stop-color="#071524"/><stop offset=".53" stop-color="#14243e"/><stop offset="1" stop-color="#13112c"/>
+    </linearGradient>
+    <linearGradient id="ice" x2=".7" y2="1">
+      <stop stop-color="#c2feff"/><stop offset=".5" stop-color="#51e6fa"/><stop offset="1" stop-color="#6879fc"/>
+    </linearGradient>
+    <linearGradient id="link">
+      <stop stop-color="#45dffa"/><stop offset="1" stop-color="#b59cff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#41c8ff" stop-opacity=".28"/><stop offset="1" stop-color="#488aff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="sky" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1" fill="#a5dfff" opacity=".18"/>
+    </pattern>
+    <g id="fan" stroke="#62e8ff">
+      <circle r="24" fill="#0a2037" stroke-width="2"/>
+      <path d="M0-19Q15-17 5-4M19 0Q17 15 4 5M0 19Q-15 17-5 4M-19 0Q-17-15-4-5" fill="#32b7db"/>
+      <circle r="5" fill="#cbffff"/>
+    </g>
+    <g id="eye">
+      <circle r="27" fill="#061935" stroke="#bffaff" stroke-width="5"/>
+      <circle r="14" fill="#ffc766"/><circle r="8" fill="#090f25"/><circle cx="5" cy="-6" r="4" fill="white"/>
+    </g>
+  </defs>
+  <rect width="1080" height="282" rx="26" fill="url(#night)"/>
+  <rect width="1080" height="282" fill="url(#sky)"/>
+  <ellipse cx="540" cy="114" rx="410" ry="225" fill="url(#glow)"/>
+  <g stroke="url(#link)" stroke-width="2" fill="none">
+    <path d="M242 110H345L365 90H467M613 90H715L735 110H838M242 124H350L370 144H467M613 144H710L730 124H838"/>
+    <circle cx="540" cy="111" r="89" opacity=".55"/>
+    <circle cx="540" cy="111" r="77" stroke-dasharray="2 9"/>
+  </g>
+  <g fill="#83ffff"><circle cx="302" cy="110" r="4"/><circle cx="405" cy="144" r="4"/></g>
+  <g fill="#d4bfff"><circle cx="694" cy="90" r="4"/><circle cx="780" cy="124" r="4"/></g>
+  <g transform="translate(180 113)">
+    <path d="M-69-42H52L69-25V40H-69Z" fill="#123758" stroke="#77edff" stroke-width="3"/>
+    <path d="M-81-56H-70V53M-45 46H10M19 46H35" stroke="#9bdbff" fill="none" stroke-width="5"/>
+    <use href="#fan" x="-32"/><use href="#fan" x="31"/>
+    <path d="M-51-32H29" stroke="#7efcff" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(540 114)">
+    <path d="M-66-66L-32-52Q0-60 32-52L66-66L57-24Q68 56 0 67Q-68 56-57-24Z" fill="url(#ice)"/>
+    <path d="M-48 10Q0 35 48 10Q30 55 0 59Q-30 55-48 10Z" fill="#d3faff"/>
+    <use href="#eye" x="-29" y="-12"/><use href="#eye" x="29" y="-12"/>
+    <path d="M-10 12L0 7L10 12L0 25Z" fill="#ffa52e"/>
+    <path d="M-20 32l7 6 7-6m12 0 7 6 7-6" stroke="#5989d2" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(900 114)" fill="#151938" stroke="#c0adff" stroke-width="3">
+    <rect x="-68" y="-50" width="136" height="88" rx="9"/>
+    <path d="M-82 38H82Q80 50 67 50H-67Q-80 50-82 38Z" fill="#807be4"/>
+    <g fill="none" stroke-linecap="round" stroke-width="5">
+      <path d="M-27-22L-45-6L-27 10M-4-24L-13 12"/>
+      <path d="M15-5L25 5L47-18" stroke="#79facc"/>
+    </g>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="28" text-anchor="middle" fill="#f1f8ff">
+    <text x="180" y="226">Your GPU</text><text x="540" y="226">OwLLM</text><text x="900" y="226">Your laptop</text>
+    <g font-size="21" fill="#c1d4ef" font-weight="400">
+      <text x="180" y="256">Serve a local model</text><text x="540" y="256">Connect the team</text><text x="900" y="256">Run agents and tests</text>
+    </g>
+  </g>
+</svg>

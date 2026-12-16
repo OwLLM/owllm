@@ -1,18 +1,30 @@
 <div align="center">
 
-<img src="assets/OWLLM_Hero.png" alt="OwLLM" width="340" />
+<img src="assets/OWLLM_Hero.png" alt="OwLLM" width="132" />
 
-# OwLLM · Build your own AI team
+# OwLLM · Your whole fleet. One AI team.
 
-**Run a model on your GPU. Put agents to work on your laptop. Check the result before you ship.**
+**Send a message to your companion on Telegram.** Ask it to investigate a camera fault on a Jetson, patch the app and test the change on your other computers.
 
-OwLLM is a free, local-first AI workstation for Windows, macOS and Linux. Mix local GGUF models, cloud APIs and supported subscriptions on one team. Give each agent a role, a set of tools and a project it can remember.
+OwLLM is a free desktop app for Windows, macOS and Linux. Put a local model, a subscription agent and a cloud API on the same project. Give each role the tools it needs.
 
-[**Try the live demo**](https://owllm.app/#tour)  ·  [**Download**](#download-owllm)  ·  [**See the MCP results**](#mcp-trial)  ·  [**★ Star OwLLM**](https://github.com/OwLLM/owllm)
+[**Try the demo**](https://owllm.app/#tour) · [**Download**](#download-owllm) · [**See the trials**](#mcp-trial) · [**★ Star OwLLM**](https://github.com/OwLLM/owllm)
 
 </div>
 
-[![A GPU workstation serves a local model to OwLLM agents running tools and tests on a laptop](assets/owllm-workflow.svg)](https://owllm.app/solutions/local-llm-app/)
+[![Example Telegram exchange about a camera reconnect bug. The Jetson and MacBook pass. The Windows office PC is offline, so the team holds the rollout. Open the full sample Devices screen.](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-fleet-example.png)](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-devices.png)
+
+**How the message reaches the machines.** Link your companion to Telegram and select the project. OwLLM routes the request to its agents. With remote access enabled, they can run commands on paired computers and return the findings to your chat. The example above uses fictional devices.
+
+## Support a customer while they keep working
+
+| What you need | What to ask your team |
+| --- | --- |
+| [Background work](https://owllm.app/solutions/ai-device-management/) | “Compare the logs on the two inspection PCs. Build the patch on the affected machine and run its test suite.” Shell work on approved devices leaves the keyboard and mouse free. |
+| [An app you can only operate on screen](https://owllm.app/solutions/ai-remote-desktop-control/) | “Open the diagnostics panel and capture the error.” Medusa Desk provides screen and input control on an authorized remote desktop. |
+| [A machine stuck before login](https://owllm.app/solutions/kvm-ai-agent/) | “Show me the boot screen and check whether the drive appears.” A connected NanoKVM or PiKVM provides the screen and keyboard even before the OS loads. |
+
+[**Open the full fleet screenshot**](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-devices.png) · [**Explore multi-account automation**](#two-accounts-on-the-same-social-network) · [**See the rescue USB**](#take-owllm-into-the-field)
 
 ## Download OwLLM
 
@@ -94,15 +106,21 @@ Every link above is permanent — it resolves to the newest release at the momen
 
 <!-- /owllm:downloads -->
 
-## Give your team a real job
+## We build OwLLM with OwLLM
 
-> “Make this checkout form work on a phone. Keep the desktop layout. Show me the result and run the tests.”
+One agent works on the interface while another works on the backend in a separate Git worktree. They share project rules and decisions through Team Memory. Review the diffs, merge the changes and check the result before release.
 
-**Point to the control.** Open a supported React project in GUI Builder, select the form and tell your project agent what to change. You can adjust the layout yourself, group components, edit padding and keep favorites in your personal library.
+![Example project. The orchestrator sets phone and desktop requirements. The coder uses a paired desktop model, applies the fix and runs tests on the laptop. The critic reviews both layouts and the test results.](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-coding-example.png)
 
-**Choose who does the work.** Try a local model for the first pass and a cloud reviewer for the diff. Parallel coding agents can work in separate Git worktrees. Project rules and Team Memory carry decisions into the next session.
+**Pick where the work runs.** A laptop can keep the repository and run tests while a paired GPU desktop handles inference. The model receives the context you send. You can also build and test directly on a paired target with the right toolchain.
 
-**See what changed.** Inspect the diff, open the shared browser and run the project’s checks. The Verification Gate reads the command’s exit status. You decide whether the result is ready.
+### Go from a selected control to a tested change
+
+![GUI Builder sample form with Save profile selected and its properties ready to edit.](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-gui-builder.png)
+
+**Point to the button.** In this GUI Builder example, select **Save profile**, ask for a wider button and bind the click to an action. Try the form, adjust the spacing yourself and save the control to your library.
+
+**Review the change.** Inspect the diff, check phone and desktop layouts in the shared browser and run your project’s tests. The Verification Gate reads the command’s exit status. You decide whether to ship.
 
 [![OwLLM Coding workspace with project navigation, agent conversation and project actions](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-coding.png)](https://owllm.app/solutions/ai-coding-agent/)
 
@@ -111,29 +129,34 @@ Every link above is permanent — it resolves to the newest release at the momen
 | [![Team Studio showing Code Operator, Research Lab and Chief of Staff](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-team-studio.png)](https://owllm.app/solutions/multi-agent-ai-platform/) | [![Model Workshop showing hardware fit ratings for local models](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-model-workshop.png)](https://owllm.app/solutions/local-llm-app/) |
 | Pick a workflow, then change the roles, handoffs, skills and tools. Start with one agent or put a second model in charge of review. | Check GPU and system memory estimates before downloading a GGUF. Prepare datasets, fine-tune supported models and export your own quantized builds. |
 
-### One project, two computers
-
-Keep inference on the machine with the graphics card. On your laptop, choose the remote inference source and run the tools where your project lives. Or keep everything on one computer.
+<details>
+<summary><b>Where your code goes and how to connect a second machine</b></summary>
 
 Network serving is opt-in. Use the server key and a trusted LAN or secure tunnel for the HTTP connection. Check the isolation indicator before granting tool access. Windows supports WSL2, with Lima on macOS and bubblewrap on Linux in beta. Cloud providers and connected tools receive the data you send them.
 
 [Set up a local model](https://owllm.app/how-to-use/) · [Explore project isolation](https://owllm.app/solutions/ai-agent-sandbox/) · [Read the agent design notes](docs/AGENTIC_DESIGN.md)
 
+</details>
+
 <a id="mcp-trial"></a>
 
-## We asked a small model to find the longest of 12 files
+## In development · Two ways to give a model less to read
 
-![Development trial on Gemma 4 E4B. Prompt tokens dropped 89.0% across the file scan and 40.1% on the first tool discovery request.](assets/mcp-trial.svg)
+### Let code handle repeated tool calls
 
-**13 model rounds became 2.** With direct calls, the model read one file at a time. With a short prompt hint, it wrote a script that compared the files inside OwLLM’s read-only sandbox. Only the result needed to go back to the model.
+We asked Gemma 4 E4B to find the longest of 12 synthetic files by line count. With direct reads it took 13 model rounds and 181,900 input tokens. With a script it took 2 rounds and 20,082 input tokens, **89% fewer across the whole task**.
 
-| 12-file scan | Direct calls | Script + prompt hint |
-| --- | ---: | ---: |
-| Model rounds | 13 | **2** |
-| Prompt tokens across the task | 181,900 | **20,082** |
-| Prompt tokens saved | — | **89.0%** |
+![Code-driven file scan. Direct reads used 181,900 prompt tokens over 13 rounds. A JavaScript loop used 20,082 over 2 rounds, saving 89% across the task.](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-scan-example.png)
 
-**A separate test asked how much context the tool list takes.** With 36 connected Model Context Protocol (MCP) tools across six servers, agents could request just the definitions they needed. That saved **40.1%** on the first prompt and took more rounds per task.
+**Why it worked.** Each direct call put another file in the conversation. On the next round the model received the earlier files and the tool list again. A prompt hint led Gemma to write one JavaScript loop. OwLLM’s `run_code` sandbox called `read_file` 12 times, counted lines and returned the result. That kept the intermediate text out of the model’s context.
+
+**Where MCP fits.** Model Context Protocol (MCP) connects the tools. Code decides how to combine their results. OwLLM checks each call and only lets scripts use permitted connected tools marked read-only by their server. Writes still require direct calls. The file trial used a built-in tool with connected MCP servers disabled.
+
+### Find MCP tools when you need them
+
+![MCP discovery reduced the first prompt by 40.1%, from 15,882 to 9,520 tokens. Mean model rounds increased from 1.1 to 2.4.](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-discovery-example.png)
+
+In a separate test, we gave Gemma the names of six MCP servers alongside OwLLM’s built-in tools. For a request like “Show my Git status”, it could search for a matching tool, read the required arguments and call `git_status` with the repo path. Deferring the 36 connected definitions saved **40.1% on the first prompt**. Searching added model rounds. The replies were simulated, so we measured tool selection and required arguments.
 
 | Tool discovery | Full list | On demand |
 | --- | ---: | ---: |
@@ -155,11 +178,38 @@ Network serving is opt-in. Use the server key and a trusted LAN or secure tunnel
 
 </details>
 
-## What would you give your team tomorrow?
+## Two accounts on the same social network
+
+Give **Studio** the product launch and **Field notes** the site visit report. Each LinkedIn account has a separate browser session, calendar and instructions. Set one to prepare drafts for review and authorize publishing separately on a connected channel.
+
+![Schedule preview with two LinkedIn accounts. Field notes has its own calendar with Prepare a draft selected.](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-social-schedule.png)
+
+**Watch a real scheduled run.** On a Jetson Orin NX, OwLLM used Gemma on a paired notebook to prepare a LinkedIn post. The first scheduled review failed. A tighter brief limited the post to approved facts and 50 words. The next run delivered a 33-word draft. Nothing was posted.
+
+[Watch from 6:52](https://owllm.app/recordings/social/session.mp4#t=412) · [Read the recorded run details](https://owllm.app/recordings/social/evidence.json)
+
+## Take OwLLM into the field
+
+**Working Windows PC** · [OwLLM Go](https://owllm.app/solutions/portable-ai-usb/) keeps your models, settings and app history on a USB drive. Bring a local model to a trusted site PC and work offline. Windows and other tools can still keep local records.
+
+**PC won’t boot** · Nightwatch is a separate **prototype** for x64 UEFI machines. Start Windows PE for startup and system file repair or Linux SystemRescue for drive inspection and file recovery. You decide when repair starts.
+
+![Nightwatch prototype menu rendering from the boot theme. Choose Windows Rescue, Linux Rescue or the internal drive.](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-nightwatch.png)
+
+*Boot menu rendering from the Nightwatch theme. The optional Rescue Link reports a read-only drive inventory to a designated OwLLM computer.*
+
+## From release notes to a launch campaign
+
+![The researcher checks release notes, the writer prepares LinkedIn and Telegram drafts and the assistant schedules a review. Nothing is sent.](https://raw.githubusercontent.com/OwLLM/.github/main/profile/screenshots/owllm-social-example.png)
+
+**Keep the brief between sessions.** Save your editorial rules in the project, keep source links in the Notebook and let Team Memory carry decisions into the next review.
+
+### More projects to try
 
 | Start with | What you can do |
 | --- | --- |
-| [A research question](https://owllm.app/solutions/ai-browser-automation/) | Open sources with an agent in the shared browser. Step in when a site needs you. Keep findings in the project Notebook. |
+| [A supplier portal](https://owllm.app/solutions/ai-browser-automation/) | “Every morning, open the order page, compare promised dates with the project plan and list the parts that will arrive late.” Step into the shared browser when a site needs you. |
+| [A mechanical assembly](https://owllm.app/solutions/digital-twin-3d-cad/) | Import an assembly into Digital Twin, select a part in the 3D view, mate its faces and inspect actuator motion. |
 | [A week of social posts](https://owllm.app/solutions/ai-social-media-manager/) | Plan content by account, organize the calendar and review drafts before publishing. |
 | [A recurring task](https://owllm.app/solutions/ai-task-scheduler/) | Put a brief on the schedule, send it to an agent and inspect the run history. |
 | [A second machine](https://owllm.app/solutions/ai-device-management/) | Pair a computer you control, inspect its screen and send work to the machine with the right tools. |

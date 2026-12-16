@@ -1,5 +1,5 @@
 {
-  "name": "OwLLM tool discovery and read-only scripting trial",
+  "name": "OwLLM code-driven execution and on-demand MCP discovery trials",
   "date": "2026-12-16",
   "status": "Development build, both options off by default",
   "model": "Gemma 4 E4B Q5_K_M",
@@ -8,6 +8,7 @@
   "source": "OwLLM internal trial, run-tool-discovery-trial.mjs",
   "limitations": "One model. Server-reported prompt tokens exclude generated tokens. No timing, price or general performance claim.",
   "discovery": {
+    "method": "Compare sending all connected MCP tool definitions with listing server names and letting the model search for matching definitions. Token reduction applies to the first request only.",
     "task": "Select the requested MCP server and tool with required arguments. Real tool definitions, simulated replies.",
     "servers": 6,
     "connectedTools": 36,
@@ -17,6 +18,7 @@
     "onDemand": { "meanFirstPromptTokens": 9520, "validCalls": 16, "meanRounds": 2.4 }
   },
   "fileScan": {
+    "method": "Compare direct read_file calls with a model-written JavaScript loop using read_file inside the run_code sandbox. Token counts sum the prompts across all model rounds.",
     "task": "Identify the file with the most lines among 12 synthetic Markdown files. Connected MCP servers disabled.",
     "direct": { "meanTotalPromptTokens": 181900, "meanRounds": 13 },
     "scriptWithPromptHint": { "meanTotalPromptTokens": 20082, "meanRounds": 2 },

@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="assets/OWLLM_Hero.png" alt="OwLLM" width="132" />
+<img src="assets/OWLLM_Hero.png" alt="OwLLM" width="600" />
 
 # OwLLM · Your whole fleet. One AI team.
+
+**Orchestrated Workflow for Large Language Models**
 
 **Send a message to your companion on Telegram.** Ask it to investigate a camera fault on a Jetson, patch the app and test the change on your other computers.
 

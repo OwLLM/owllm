@@ -228,16 +228,18 @@ Give **Studio** the product launch and **Field notes** the site visit report. Ea
 
 ## ✨ Recent highlights
 
+- **1.2.0 — See your team at work, run schedules silently.** The new **Hybrid view** gives the agents at work large chat cards while the others wait below. **Run silently** keeps scheduled jobs from switching your page or opening windows in front of you. Every agent has a new character, **Robots or Owls**. The chat pins the active goal and shows skills, date and duration for each run. Copy memory between projects, and API keys are now encrypted on disk.
 - **1.1.9 — One workspace, a new look, automatic Sync.** Agents and Coding now share one workspace: Solo or Team, Chat or Graph, from the same header. A clean run merges and syncs without pressing a button, including the second agent's work. New **Pocket Foundry** team portraits and icons, a composer that always shows who gets your message, editable Quick run rules, and full context for Qwen4 mixture-of-experts models.
 - **1.1.7 — GUI Master and Flight Path.** Select a control and ask GUI Master to change it. Watch the preview refresh, sketch artwork in AI Drawing and bring a saved component into your project. In Agents, replay a run and inspect each recorded handoff on the editable graph.
 - **1.1.6 — GUI Builder on real projects, Qwen4 that fits:** the builder previews a project's real React screens (missing preview tools installed with one click, Vite settings handled), and the item you pick is shared with the project's agent so you can just say "make this wider". Qwen4 mixture-of-experts models keep their experts in system RAM and their lookup tables on disk, so bigger models run on smaller GPUs. Engines no longer ask to update after a brief GPU detection hiccup.
 - **1.1.5 — GUI Builder grows up:** the builder opens in its own window from a new header button, opens straight into the project you are working on, and keeps a personal **component library** you can reuse across projects. A new **Design Mode** lets you pick any control or container on screen and restyle it visually. Newest models (GPT-6.3 Astra, Gemini 4 Carbon/Neon/Hydrogen, Mistral Large 4), correct plan-usage bars, page translation and script pop-ups in the in-app browser, and smarter local-model downloads.
 
 <details>
-<summary><b>Full changelog (0.6.37 → 1.1.9)</b></summary>
+<summary><b>Full changelog (0.6.37 → 1.2.0)</b></summary>
 
 | Version | Highlight |
 |---|---|
+| **1.2.0** | **Hybrid view** between Chat and Graph · **Run silently** for scheduled agent tasks, on by default · agent characters in two sets, **Robots or Owls** · chat layout with pinned goal, skills per run, full date, time and duration · live Team dashboard with searchable history · copy memory between projects · Social Media Team for existing projects · API keys encrypted on disk · Claude Opus 5.6, Sonnet 5.6, Kimi K3.2 Flash and more models · confirmation before closing a page · new icons and Rules tab |
 | **1.1.9** | **Agents and Coding in one workspace** · **automatic Sync** after a clean run, second agent included · **Pocket Foundry** portraits and icons (original owls still in the picker) · message recipient shown in the composer, chosen from its **To** menu · redesigned crew window (Agents, Connections, Skills) · editable Quick run rules · Qwen4 MoE context sized with system RAM · fix for the in-app browser crash on `file:` and `data:` pages · GUI Builder handles Vite asset imports |
 | **1.1.8** | Windows automatic updates wait up to 60 seconds for temporary file locks to clear before checking for a running app |
 | **1.1.7** | GUI Master remembers each project and works across Live GUI, Components, AI Drawing and My Library · Flight Path combines replay and editing for Solo and Team · file attachments in Companion and GUI Master · improved previews for large documents |

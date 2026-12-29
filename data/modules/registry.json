@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "registryVersion": "2026.12.15",
-  "publishedAt": "2026-12-14T15:05:28Z",
+  "registryVersion": "2026.12.29",
+  "publishedAt": "2026-12-29T13:55:26Z",
   "channels": [
     "stable",
     "beta",
@@ -30,13 +30,13 @@
             "vramGb": 4,
             "diskGb": 1
           },
-          "sizeBytes": 772975065,
+          "sizeBytes": 798330207,
           "channels": {
             "stable": {
-              "version": "b13265-cuda12.4-owllm1",
-              "releasedAt": "2026-12-14T15:05:28Z",
-              "downloadUrl": "https://github.com/OwLLM/owllm/releases/download/modules-2026.12.15/local-inference-cuda-b13265-cuda12.4-owllm1.zip",
-              "sha256": "0acc4c23e7a77dd6c1f1c73e5786d254ceeb7c22ee8951dd20ad43209bf75876",
+              "version": "b13800-cuda12.4-owllm1",
+              "releasedAt": "2026-12-29T13:55:26Z",
+              "downloadUrl": "https://github.com/OwLLM/owllm/releases/download/modules-2026.12.29/local-inference-cuda-b13800-cuda12.4-owllm1.zip",
+              "sha256": "cc99b32a7690889df98b4d58fc680d51754af2b9d6e6b9aab1ea6bab435d213b",
               "minShellVersion": "0.1.0",
               "signature": null
             }
@@ -50,13 +50,13 @@
             "vramGb": 4,
             "diskGb": 1
           },
-          "sizeBytes": 24547177,
+          "sizeBytes": 25255544,
           "channels": {
             "stable": {
-              "version": "b13265-vulkan-owllm1",
-              "releasedAt": "2026-12-14T15:05:28Z",
-              "downloadUrl": "https://github.com/OwLLM/owllm/releases/download/modules-2026.12.15/local-inference-vulkan-b13265-vulkan-owllm1.zip",
-              "sha256": "527b29ee9d1adb6481c19541dcd81571b23359a946fca4ecad49f142d76c0bc4",
+              "version": "b13800-vulkan-owllm1",
+              "releasedAt": "2026-12-29T13:55:26Z",
+              "downloadUrl": "https://github.com/OwLLM/owllm/releases/download/modules-2026.12.29/local-inference-vulkan-b13800-vulkan-owllm1.zip",
+              "sha256": "b87892b1e24bd7dd8c08a073077db887b8ab1497347cf6f62cd8bf3bd2f411c7",
               "minShellVersion": "0.1.0",
               "signature": null
             }
@@ -69,13 +69,13 @@
           "requires": {
             "diskGb": 1
           },
-          "sizeBytes": 22089237,
+          "sizeBytes": 22631194,
           "channels": {
             "stable": {
-              "version": "b13265-cpu-owllm1",
-              "releasedAt": "2026-12-14T15:05:28Z",
-              "downloadUrl": "https://github.com/OwLLM/owllm/releases/download/modules-2026.12.15/local-inference-cpu-b13265-cpu-owllm1.zip",
-              "sha256": "e17df584166b7ffb2a99a1f7620699624eb6aa5085df0195cf94d533f1a349d9",
+              "version": "b13800-cpu-owllm1",
+              "releasedAt": "2026-12-29T13:55:26Z",
+              "downloadUrl": "https://github.com/OwLLM/owllm/releases/download/modules-2026.12.29/local-inference-cpu-b13800-cpu-owllm1.zip",
+              "sha256": "c7dc7a68530d04bde77f78438bc184ca50c39865dfd2ee15e27f397d6414e27e",
               "minShellVersion": "0.1.0",
               "signature": null
             }
@@ -88,13 +88,13 @@
           "requires": {
             "diskGb": 1
           },
-          "sizeBytes": 28889033,
+          "sizeBytes": 29694470,
           "channels": {
             "stable": {
-              "version": "b13265-metal",
-              "releasedAt": "2026-12-14T15:05:28Z",
-              "downloadUrl": "https://github.com/OwLLM/owllm/releases/download/modules-2026.12.15/local-inference-metal-b13265-metal.zip",
-              "sha256": "4ba0c33070618ecadea98ad443c2a7072a6ad00d9c3d72f821c7b708bcebb4b8",
+              "version": "b13800-metal",
+              "releasedAt": "2026-12-29T13:55:26Z",
+              "downloadUrl": "https://github.com/OwLLM/owllm/releases/download/modules-2026.12.29/local-inference-metal-b13800-metal.zip",
+              "sha256": "cf3b312d49cbe7e96dcc91d47299bdccc65a19d6e0d2981b3ba985a1afdebde9",
               "minShellVersion": "0.1.0",
               "signature": null
             }
@@ -108,13 +108,13 @@
             "vramGb": 2,
             "diskGb": 1
           },
-          "sizeBytes": 36480103,
+          "sizeBytes": 37700741,
           "channels": {
             "stable": {
-              "version": "b13265-vulkan",
-              "releasedAt": "2026-12-14T15:05:28Z",
-              "downloadUrl": "https://github.com/OwLLM/owllm/releases/download/modules-2026.12.15/local-inference-linux-vulkan-b13265-vulkan.zip",
-              "sha256": "7634fadfab78d477b1f7d7e30265d80cee5c8c956e3364259509ee30a92428a4",
+              "version": "b13800-vulkan",
+              "releasedAt": "2026-12-29T13:55:26Z",
+              "downloadUrl": "https://github.com/OwLLM/owllm/releases/download/modules-2026.12.29/local-inference-linux-vulkan-b13800-vulkan.zip",
+              "sha256": "758139e050bbd99775705c747417f259a0ad07267771b4a94f37aee81ae589ba",
               "minShellVersion": "0.1.0",
               "signature": null
             }
@@ -127,13 +127,13 @@
           "requires": {
             "diskGb": 1
           },
-          "sizeBytes": 32004914,
+          "sizeBytes": 33009609,
           "channels": {
             "stable": {
-              "version": "b13265-cpu",
-              "releasedAt": "2026-12-14T15:05:28Z",
-              "downloadUrl": "https://github.com/OwLLM/owllm/releases/download/modules-2026.12.15/local-inference-linux-cpu-b13265-cpu.zip",
-              "sha256": "76329fe73cee6da8da7ac2ba4d168d21af43c58c6b8b1254720d9c4e8b511027",
+              "version": "b13800-cpu",
+              "releasedAt": "2026-12-29T13:55:26Z",
+              "downloadUrl": "https://github.com/OwLLM/owllm/releases/download/modules-2026.12.29/local-inference-linux-cpu-b13800-cpu.zip",
+              "sha256": "87b83060e5deaf4466547a4e719035700ed05b1fa457374ee534b86862769f9b",
               "minShellVersion": "0.1.0",
               "signature": null
             }
@@ -149,13 +149,13 @@
             "diskGb": 2,
             "cudaMajorMin": 13
           },
-          "sizeBytes": 544617747,
+          "sizeBytes": 543602469,
           "channels": {
             "stable": {
-              "version": "b13265-cuda13.2",
-              "releasedAt": "2026-12-14T15:05:28Z",
-              "downloadUrl": "https://github.com/OwLLM/owllm/releases/download/modules-2026.12.15/local-inference-linux-arm64-cuda-b13265-cuda13.2.zip",
-              "sha256": "ec60402f9d7924464dbefefac75715555ecc515f6fc1069bf56e2c13bd9bc815",
+              "version": "b13800-cuda13.2",
+              "releasedAt": "2026-12-29T13:55:26Z",
+              "downloadUrl": "https://github.com/OwLLM/owllm/releases/download/modules-2026.12.29/local-inference-linux-arm64-cuda-b13800-cuda13.2.zip",
+              "sha256": "97602e8bbfe8e0bce80d34c641b22f5de2ce775d3c5f4844d1d7b9c937acadc4",
               "minShellVersion": "0.1.0",
               "signature": null
             }
@@ -168,13 +168,13 @@
           "requires": {
             "diskGb": 1
           },
-          "sizeBytes": 27262411,
+          "sizeBytes": 28284325,
           "channels": {
             "stable": {
-              "version": "b13265-cpu",
-              "releasedAt": "2026-12-14T15:05:28Z",
-              "downloadUrl": "https://github.com/OwLLM/owllm/releases/download/modules-2026.12.15/local-inference-linux-arm64-cpu-b13265-cpu.zip",
-              "sha256": "c1f66e09159666642a4efa5bd75368c5443f97ec1e9141d1b3398a53b6ecd697",
+              "version": "b13800-cpu",
+              "releasedAt": "2026-12-29T13:55:26Z",
+              "downloadUrl": "https://github.com/OwLLM/owllm/releases/download/modules-2026.12.29/local-inference-linux-arm64-cpu-b13800-cpu.zip",
+              "sha256": "27485a469014ff3fbdd73f8e9541f16935351f8055bf68390c951327639ea16d",
               "minShellVersion": "0.1.0",
               "signature": null
             }

@@ -237,10 +237,11 @@ Give **Studio** the product launch and **Field notes** the site visit report. Ea
 - **1.1.5 — GUI Builder grows up:** the builder opens in its own window from a new header button, opens straight into the project you are working on, and keeps a personal **component library** you can reuse across projects. A new **Design Mode** lets you pick any control or container on screen and restyle it visually. Newest models (GPT-6.3 Astra, Gemini 4 Carbon/Neon/Hydrogen, Mistral Large 4), correct plan-usage bars, page translation and script pop-ups in the in-app browser, and smarter local-model downloads.
 
 <details>
-<summary><b>Full changelog (0.6.37 → 1.2.3)</b></summary>
+<summary><b>Full changelog (0.6.37 → 1.2.4)</b></summary>
 
 | Version | Highlight |
 |---|---|
+| **1.2.4** | **Windows catches up with 1.2.3**: phone from anywhere, files and voice both ways, Devices page · all local engines updated to **llama.cpp b13800** |
 | **1.2.3** | **OwLLM Remote 1.1.0 for Android works from anywhere**, encrypted from phone to PC · photos, documents and voice messages both ways · Devices page with specs, screens open in Medusa Desk · customer invitations valid seven days · full chat toggle and Stop on each working agent card |
 | **1.2.1** | Playable **treasure hunt**, The Three Legends · **Subscription Sharing** for API subscriptions, with invitation, limits and end date · attach files of any type and size · Notebook Digest keeps small requests short, with edit, merge, drop and stop · one way to open a project · projects on exFAT and FAT32 drives · online devices first · Mac companion placement with two displays · no Notebook card stuck on Running after a crash · new Home icons |
 | **1.2.0** | **Hybrid view** between Chat and Graph · **Run silently** for scheduled agent tasks, on by default · agent characters in two sets, **Robots or Owls** · chat layout with pinned goal, skills per run, full date, time and duration · live Team dashboard with searchable history · copy memory between projects · Social Media Team for existing projects · API keys encrypted on disk · Claude Opus 5.6, Sonnet 5.6, Kimi K3.2 Flash and more models · confirmation before closing a page · new icons and Rules tab |

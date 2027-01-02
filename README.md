@@ -228,6 +228,7 @@ Give **Studio** the product launch and **Field notes** the site visit report. Ea
 
 ## ✨ Recent highlights
 
+- **1.2.7 — Sync without repeated downloads, and a ready-made support project for each customer.** A crash can no longer leave account sync downloading your whole history again and again. The account window now shows what went wrong when sync has a problem. Create a companion without choosing a project, and OwLLM makes a tech-support project for that customer, with its own rules and a support skill.
 - **1.2.6 — Give each customer companion its own project.** Open **Project settings → Companion** to choose its model, devices, permissions and invitations in one place. Customers can send a service request with `/request`; you approve or decline it, and the approved work runs even with the project closed. Reports stay private until you choose **Send to customer**.
 - **1.2.5 — Keep your browser tabs together by project.** On Windows and Mac, switch projects from a single list, find recent pages beside your shortcuts and zoom with Ctrl + scroll. Closing the last tab keeps you in the same project. In chat, see which microphone is listening and check the sound level. To connect [OwLLM Remote](https://owllm.app/download/#mobile), choose **Devices → Pair a phone**.
 
@@ -240,10 +241,11 @@ Give **Studio** the product launch and **Field notes** the site visit report. Ea
 - **1.1.5 — GUI Builder grows up:** the builder opens in its own window from a new header button, opens straight into the project you are working on, and keeps a personal **component library** you can reuse across projects. A new **Design Mode** lets you pick any control or container on screen and restyle it visually. Newest models (GPT-6.3 Astra, Gemini 4 Carbon/Neon/Hydrogen, Mistral Large 4), correct plan-usage bars, page translation and script pop-ups in the in-app browser, and smarter local-model downloads.
 
 <details>
-<summary><b>Full changelog (0.6.37 → 1.2.6)</b></summary>
+<summary><b>Full changelog (0.6.37 → 1.2.7)</b></summary>
 
 | Version | Highlight |
 |---|---|
+| **1.2.7** | Account sync no longer repeats the full download after a crash · sync problems shown in the account window · a tech-support project made for each new companion · machine cards with country and online status |
 | **1.2.6** | Customer companions set up inside their project · one model for desktop, phone and linked chats · customer service requests with your approval · private reports and Support replies · machines grouped by type |
 | **1.2.5** | Larger browser controls and separate project tabs on Windows and Mac · microphone selector and level meter · one-click phone pairing · safer login editing · automatic cleanup of old build files |
 | **1.2.4** | **Windows catches up with 1.2.3**: phone from anywhere, files and voice both ways, Devices page · all local engines updated to **llama.cpp b13800** |
